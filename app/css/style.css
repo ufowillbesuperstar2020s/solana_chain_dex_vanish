@@ -1,0 +1,54 @@
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+
+/* Additional styles */
+@import 'additional-styles/utility-patterns.css';
+@import 'additional-styles/flatpickr.css';
+
+@import 'tailwindcss/utilities';
+@import './font.css';
+
+::-webkit-scrollbar-track {
+  -webkit-box-shadow: inset 0 0 4px rgba(0, 0, 0, 0.3);
+  @apply cursor-pointer bg-black-700;
+}
+
+::-webkit-scrollbar {
+  @apply h-[4px] w-[4px] cursor-pointer bg-black-700;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply cursor-pointer rounded-full border-[2px] border-gray-300 bg-gray-300 transition-colors duration-200;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-gray-200;
+}
+
+::-webkit-scrollbar-thumb:active {
+  @apply border-gray-400 bg-gray-400;
+}
+
+.Toastify__toast {
+  @apply !bg-black-700 !text-gray-200;
+}
+
+.Toastify__close-button {
+  @apply !text-gray-200;
+}
+
+.Toastify__toast--success .Toastify__toast-icon svg {
+  @apply !fill-[#3DFF74];
+}
+
+.Toastify__toast--success .Toastify__progress-bar--wrp .Toastify__progress-bar {
+  @apply !bg-[#3DFF74];
+}
+
+.Toastify__toast--error .Toastify__toast-icon svg {
+  @apply !fill-[#FF3A68];
+}
+
+.Toastify__toast--error .Toastify__progress-bar--wrp .Toastify__progress-bar {
+  @apply !bg-[#FF3A68];
+}
